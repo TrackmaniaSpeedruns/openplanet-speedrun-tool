@@ -28,7 +28,7 @@ class HomeSWTab : SWTab
             UI::PushFont(Fonts::Header);
             UI::Text(PLUGIN_ICON + "LiveSplit");
             UI::PopFont();
-            UI::Text("Connexion status:");
+            UI::Text("Connection status:");
             UI::SameLine();
             if (g_LiveSplit.connected) {
                 UI::Text("\\$0f0" + Icons::Check + " \\$zConnected \\$777("+PluginSettings::LiveSplitHost+":"+PluginSettings::LiveSplitPort+")");
